@@ -1,8 +1,8 @@
 Možnosti triedy
 ===============
-Možnosti tried sa uvádzajú do hranatých zátvoriek za `\documentclass` a pred `{rnthesis}`. Tučným písmom sú označené implicitné možnosti.
+Možnosti tried sa uvádzajú do hranatých zátvoriek za `\documentclass` a pred `{rnthesis}`. 
 
-*	**`a4paper`**. Nastaví štandardný papier pre LaTeX. Vcelku potrebné, keďže sa nepredpokladá, že niekto bude písať diplomku na A0. (V študovni Angely Merici sa nachádza jedna na A5ke :-)
+*	**`a4paper`**. Nastaví štandardný papier pre LaTeX. Vcelku potrebné, keďže sa nepredpokladá, že niekto bude písať diplomku na A0. (V študovni Angely Merici sa nachádza jedna na A5ke :-)). **Prednastavená možnosť**.
 *	**`english`**. Nastaví anglickú lokalizáciu pre titulnú stranu a ďalšie texty (*Thanks*, *thesis*). V kombinácii s `\usepackage{babel}` môžete vyvíjať anglické práce.
 *	**`thesismargins`**. Nastaví okraje v súlade so smernicou rektora.
 	*	zľava (vnútorný): 3,5 cm
