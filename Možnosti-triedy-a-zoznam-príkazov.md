@@ -1,0 +1,85 @@
+Možnosti triedy
+===============
+Možnosti tried sa uvádzajú do hranatých zátvoriek za `\documentclass` a pred `{rnthesis}`. Tučným písmom sú označené implicitné možnosti.
+
+*	**`a4paper`**. Nastaví štandardný papier pre LaTeX. Vcelku potrebné, keďže sa nepredpokladá, že niekto bude písať diplomku na A0. (V študovni Angely Merici sa nachádza jedna na A5ke :-)
+*	**`english`**. Nastaví anglickú lokalizáciu pre titulnú stranu a ďalšie texty (*Thanks*, *thesis*). V kombinácii s `\usepackage{babel}` môžete vyvíjať anglické práce.
+*	**`thesismargins`**. Nastaví okraje v súlade so smernicou rektora.
+	*	zľava (vnútorný): 3,5 cm
+	*   sprava (vonkajší): 2 cm
+    *	horný a dolný: 2,5 cm 
+*	**`thesislinespacing`**. Nastaví ,,primerané" riadkovanie. Ekvivalentné 
+
+		\renewcommand{\baselinestretch}{1.4}
+*	**`thesischapterstyle`**. Nastaví alternatívny vzhľad nadpisov pre kapitoly.
+*	**`usesections`**. Optimalizuje parametre na prípad, že miesto chapterov sa používajú section ako nadpisy najvyššej úrovne. Umožňuje ľahšiu migráciu textov z triedy `article`. Pozri tiež štýl [`rnt-thm-s.sty`](#).
+*	**`showhonesty`**. Zobraziť *Vyhlásenie* (*„Vyhlasujem, že ... som použil v súlade...“*). V nových diplomových prácach to nie je povinná časť práce.
+*	**`upjsfrontpage`**. Použije titulný v striktnom súlade so smernicou UPJŠ. Meno autora sa nachádza na novom riadku v ľavom dolnom rohu. Defaultne zapnuté. V opačnom prípade použije jemne odlišný štýl použitý v starších verziách šablóny, kde je meno autora v *pravom* dolnom rohu, na tom istom riadku ako rok a miesto vydania.
+*	**`disablespecwarning`**. Zakáže vysádzanie strany s upozornením, že namiesto vzoru sa má použiť schválené zadanie vytlačené z AIS podpísané vedúcim ústavu. Defaultne vypnuté, teda strana s upozornením sa vysádže.
+*	**`longabstracts`**. Zalomí stranu za slovenským abstraktom. Inými slovami, oba abstrakty budú začínať vždy na novej strane, čo sa môže hodiť v prípade, ak zaberajú viac než jednu stranu.
+
+Preddefinované príkazy
+======================
+Povinné príkazy
+----------------
+
+*	**`\title`**: Celý názov záverečnej práce
+	
+		\title{O diplomových prácach}		
+
+*	**`\author`**: Autor práce vrátane akademických titulov.
+	
+
+		\author{Bc. Milan Makrela}
+
+*	**`\typprace`**: Typ práce: bakalárska / magisterská / rigorózna
+	
+
+		\typprace{bakalárska}
+
+*	**`\pracovisko`**: Pracovisko / ústav / katedra, na ktorom je odovzdávaná práca.
+	
+		\pracovisko{Ústav informatiky}
+
+*	**`\veduci`**: Meno vedúceho práce, vrátane všetkých akademických titulov.
+	
+
+		\veduci{doc. RNDr. Jozef Mak, DrSc.}
+
+*	**`\rok`**: Rok podania záverečnej práce
+	
+
+		\rok{2016}
+
+*	**`\miesto`**: Miesto podania záverečnej práce.
+	
+
+		\miesto{Košice}
+
+Voliteľné príkazy
+-------------------
+
+*	**`\konzultant`**: Meno konzultanta vrátane titulov. Použité na titulnej strane.
+
+*	**`\odbor`**: Študijný odbor, v ktorom študent mieni absolvovať odovzdaním tejto práce.
+
+*	**`\studprog`**: Študijný program, v ktorom študent mieni absolvovať odovzdaním tejto práce.
+
+*	**`\podakovanie`**: Poďakovanie, či už vedúcemu, alebo nejakej inej osobe/zvieraťu/objektu
+
+*	**`\vyhlasenie`**: Vyhlásenie o dodržiavaní podmienok pri písaní diplomovej práce. Pri neuvedení je použitý štandardný ďakovný text. Zobrazuje sa len vtedy, ak je zapnutá možnosť šablóny showhonesty.
+
+*	**`\abstrakt`**: Stručný abstrakt práce v slovenskom jazyku.
+
+*	**`\abstract`**: Stručný abstrakt práce v anglickom jazyku.
+
+Ďalšie príkazy použiteľné v texte
+----------------------------------
+
+*	**`\osoba`**: Indikuje meno osoby. Štandardne vysádzané kapitálkami.
+
+		\osoba{Donald Ervin Knuth}
+
+*	**`\pojem`**: Indikuje pojem či termín. Štandardne vysádzané kurzívou.
+	
+		Tento \pojem{termín} je dôležitý.
