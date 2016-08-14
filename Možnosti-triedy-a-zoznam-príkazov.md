@@ -12,7 +12,7 @@ Možnosti tried sa uvádzajú do hranatých zátvoriek za `\documentclass` a pre
 
 		\renewcommand{\baselinestretch}{1.4}
 *	**`thesischapterstyle`**. Nastaví alternatívny vzhľad nadpisov pre kapitoly.
-*	**`usesections`**. Optimalizuje parametre na prípad, že miesto chapterov sa používajú section ako nadpisy najvyššej úrovne. Umožňuje ľahšiu migráciu textov z triedy `article`. Pozri tiež štýl [`rnt-thm-s.sty`](#).
+*	**`usesections`**. Optimalizuje parametre na prípad, že miesto chapterov sa používajú section ako nadpisy najvyššej úrovne. Umožňuje ľahšiu migráciu textov z triedy `article`. Pozri tiež štýl [`rnt-thm-s.sty`](https://github.com/novotnyr/rnthesis/wiki/rnt-thm.sty:-%C5%A1t%C3%BDl-pre-vety,-defin%C3%ADcie-a-d%C3%B4kazy).
 *	**`showhonesty`**. Zobraziť *Vyhlásenie* (*„Vyhlasujem, že ... som použil v súlade...“*). V nových diplomových prácach to nie je povinná časť práce.
 *	**`upjsfrontpage`**. Použije titulný v striktnom súlade so smernicou UPJŠ. Meno autora sa nachádza na novom riadku v ľavom dolnom rohu. Defaultne zapnuté. V opačnom prípade použije jemne odlišný štýl použitý v starších verziách šablóny, kde je meno autora v *pravom* dolnom rohu, na tom istom riadku ako rok a miesto vydania.
 *	**`disablespecwarning`**. Zakáže vysádzanie strany s upozornením, že namiesto vzoru sa má použiť schválené zadanie vytlačené z AIS podpísané vedúcim ústavu. Defaultne vypnuté, teda strana s upozornením sa vysádže.
