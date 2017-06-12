@@ -23,4 +23,6 @@ Prvé tri balíčky sú funkčne ekvivalentné a voľba závisí na preferenciá
 
 ### Dva popisky obrázkov vedľa seba
 
-Dva popisky vedľa seba možno dosiahnuť pomocou balíčka [`subcaption`](https://www.ctan.org/tex-archive/macros/latex/contrib/caption).
+Dva popisky obrázkov vedľa seba možno dosiahnuť pomocou balíčka [`subcaption`](https://www.ctan.org/tex-archive/macros/latex/contrib/caption).
+
+Je to vhodné pre situácie, ak obrázok (`figure`) pozostáva z dvoch obrázkov vedľa seba, ktoré potrebujú mať samostatné podpopisky.
