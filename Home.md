@@ -20,3 +20,7 @@ K dispozícii sú najvýznamnejšie balíčky:
 * `listings` na vloženie zdrojového kódu z externého súboru. 
 
 Prvé tri balíčky sú funkčne ekvivalentné a voľba závisí na preferenciách. Ak nie sú potrebné vlastné kľúčové slová v algoritmoch, úplne postačí balíček `algorithmic`. Vlastné kľúčové slová možno použiť v `algorithmicx`.
+
+### Dva popisky obrázkov vedľa seba
+
+Dva popisky vedľa seba možno dosiahnuť pomocou balíčka [`subcaption`](https://www.ctan.org/tex-archive/macros/latex/contrib/caption).
