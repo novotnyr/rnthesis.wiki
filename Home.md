@@ -5,3 +5,18 @@ Hľadáte dokumentáciu k šablóne pre záverečné práce?
 * Informácie k [`rnt-pic.sty`](https://github.com/novotnyr/rnthesis/wiki/rnt-pic.sty:-%C5%A1t%C3%BDl-pre-jednoduch%C3%A9-vkladanie-obr%C3%A1zkov) pre vkladanie obrázkov.
 * Informácie k [`rnt-thm.sty` a `rnt-thm-s.sty`](https://github.com/novotnyr/rnthesis/wiki/rnt-pic.sty:-%C5%A1t%C3%BDl-pre-jednoduch%C3%A9-vkladanie-obr%C3%A1zkov) pre definície, vety a dôkazy.
 * [FAQ: často kladené otázky](https://github.com/novotnyr/rnthesis/wiki/FAQ:-%C4%8Casto-kladen%C3%A9-ot%C3%A1zky)
+
+Užitočné balíčky
+----------------
+
+### Algoritmy
+Anglický prehľad balíčkov, vrátane dokumentácie, je k dispozícii v sekcii [*LaTeX/Algorithms*](https://en.wikibooks.org/wiki/LaTeX/Algorithms) na WikiBooks.
+
+K dispozícii sú najvýznamnejšie balíčky:
+
+* `algorithmicx`, 
+* `algorithmic`,
+* `algorithm2e`, 
+* `listings` na vloženie zdrojového kódu z externého súboru. 
+
+Prvé tri balíčky sú funkčne ekvivalentné a voľba závisí na preferenciách. Ak nie sú potrebné vlastné kľúčové slová v algoritmoch, úplne postačí balíček `algorithmic`. Vlastné kľúčové slová možno použiť v `algorithmicx`.
