@@ -61,6 +61,12 @@ Voliteľné príkazy
 
 *	**`\konzultant`**: Meno konzultanta vrátane titulov. Použité na titulnej strane.
 
+*	**`\konzultanti`**: Mená konzultantov vrátane titulov. Použité na titulnej strane. Použite nasledovný formát:
+
+		\konzultanti{RNDr. Henrich Žralok, DrSc. \\ \> doc. RNDr. Henrieta Žraloková, PhD}
+
+	Tento príkaz sa interne používa v prostredí `tabbing`, čo je dôvod na zalomenie nového riadku (`\\`) a odsadenie mena druhého a ďalšieho konzultanta.
+
 *	**`\odbor`**: Študijný odbor, v ktorom študent mieni absolvovať odovzdaním tejto práce.
 
 *	**`\studprog`**: Študijný program, v ktorom študent mieni absolvovať odovzdaním tejto práce.
