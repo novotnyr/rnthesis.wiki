@@ -82,6 +82,15 @@ Voliteľné príkazy
 
 *	**`\vyhlasenie`**: Vyhlásenie o dodržiavaní podmienok pri písaní diplomovej práce. Pri neuvedení je použitý štandardný ďakovný text. Zobrazuje sa len vtedy, ak je zapnutá možnosť šablóny showhonesty.
 
+### Úvod, záver a špeciálne nadpisy
+
+*	**`\uvod`**: nadpis "Úvod" rovnakej veľkosti ako `\chapter`, ktorý nie je číslovaný, ale uvádza sa v obsahu. 
+*	**`\zaver`**: nadpis "Záver" rovnakej veľkosti ako `\chapter`, ktorý nie je číslovaný, ale uvádza sa v obsahu. 
+*	**`\chapternonumber`**: nadpis rovnaký ako `\chapter`, ktorý nie je číslovaný, ale uvádza sa v obsahu. Ukážka:
+
+		\chapternonumber{Záver}
+
+
 ### Abstrakty
 
 *	**`\abstrakt`**: Stručný abstrakt práce v slovenskom jazyku.
