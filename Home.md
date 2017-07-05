@@ -9,6 +9,15 @@ Hľadáte dokumentáciu k šablóne pre záverečné práce?
 Užitočné balíčky
 ----------------
 
+### Súvislé číslovanie rovníc
+
+Súvislé číslovanie rovníc bez ohľadu na číslo kapitoly možno dosiahnuť pomocou balíčka `chngcntr`. V štandardnom správaní má prvá rovnica v kapitole 1 očíslovanie 1.1, a prvá rovnica v kapitole 2 očíslovanie 2.1. S použitím balíčka možno dosiahnuť číslovanie 1, 2, atď.
+
+    \usepackage{chngcntr}
+    \counterwithout{equation}{chapter} % všetky rovnice budú číslované súvisle krížom cez kapitoly `chapter`
+    % Ocislujme spojite aj vety
+    \counterwithout{veta}{chapter} % všetky vety budú číslované súvisle krížom cez kapitoly `chapter`. Platí pre vety v balíčka `rnt-thm`.
+
 ### Algoritmy
 Anglický prehľad balíčkov, vrátane dokumentácie, je k dispozícii v sekcii [*LaTeX/Algorithms*](https://en.wikibooks.org/wiki/LaTeX/Algorithms) na WikiBooks.
 
