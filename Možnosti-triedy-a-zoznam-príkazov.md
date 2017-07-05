@@ -85,6 +85,17 @@ Voliteľné príkazy
 
 *	**`\abstract`**: Stručný abstrakt práce v anglickom jazyku.
 
+### Prílohy
+
+*	**`\prilohy`**: začne sekciu s prílohami. V obsahu sa zobrazí ako samostatný nadpis "Prílohy" v súlade so smernicou.
+*	**`\priloha`**: označuje nadpis prílohy. Každý takýto nadpis je označený písmenom (napr. *Príloha A*). Tento príkaz funguje podobne ako `\chapter`:
+
+		\prilohy
+		\priloha{ASCII Art}
+		..text prílohy A.
+		\priloha{Architektúra}
+		..text prílohy B..
+
 Ďalšie príkazy použiteľné v texte
 ----------------------------------
 
