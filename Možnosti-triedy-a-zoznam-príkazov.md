@@ -82,7 +82,7 @@ Voliteľné príkazy
 
 *	**`\vyhlasenie`**: Vyhlásenie o dodržiavaní podmienok pri písaní diplomovej práce. Pri neuvedení je použitý štandardný ďakovný text. Zobrazuje sa len vtedy, ak je zapnutá možnosť šablóny showhonesty.
 
-### Abstrakty
+### Abstrakty
 
 *	**`\abstrakt`**: Stručný abstrakt práce v slovenskom jazyku.
 
