@@ -37,6 +37,12 @@ Povinné príkazy
 
 		\typprace{bakalárska}
 
+*	**`\inytypprace`**: Ak práca nie je tvaru "____ práca", možno zvoliť vlastný typ.
+	
+
+		\typprace{projekt k dizertačnej skúške}
+
+
 *	**`\pracovisko`**: Pracovisko / ústav / katedra, na ktorom je odovzdávaná práca.
 	
 		\pracovisko{Ústav informatiky}
