@@ -16,7 +16,8 @@ Možnosti tried sa uvádzajú do hranatých zátvoriek za `\documentclass` a pre
 *	**`showhonesty`**. Zobraziť *Vyhlásenie* (*„Vyhlasujem, že ... som použil v súlade...“*). V nových diplomových prácach to nie je povinná časť práce.
 *	**`upjsfrontpage`**. Použije titulný v striktnom súlade so smernicou UPJŠ. Meno autora sa nachádza na novom riadku v ľavom dolnom rohu. Defaultne zapnuté. V opačnom prípade použije jemne odlišný štýl použitý v starších verziách šablóny, kde je meno autora v *pravom* dolnom rohu, na tom istom riadku ako rok a miesto vydania.
 *	**`disablespecwarning`**. Zakáže vysádzanie strany s upozornením, že namiesto vzoru sa má použiť schválené zadanie vytlačené z AIS podpísané vedúcim ústavu. Defaultne vypnuté, teda strana s upozornením sa vysádže.
-*	**`longabstracts`**. Zalomí stranu za slovenským abstraktom. Inými slovami, oba abstrakty budú začínať vždy na novej strane, čo sa môže hodiť v prípade, ak zaberajú viac než jednu stranu.
+*	**`longabstracts`**. Zalomí stranu za slovenským abstraktom. Inými slovami, oba abstrakty budú začínať vždy na novej strane, čo sa môže hodiť v prípade, ak zaberajú viac než jednu stranu. **Prednastavená možnosť**.
+*	**`combineabstracts`**. Abstrakty sú umiestnené na rovnakú stranu. To je v spore so smernicou UPJŠ a funguje len pre krátke abstrakty.
 
 Preddefinované príkazy
 ======================
@@ -81,10 +82,13 @@ Voliteľné príkazy
 
 *	**`\vyhlasenie`**: Vyhlásenie o dodržiavaní podmienok pri písaní diplomovej práce. Pri neuvedení je použitý štandardný ďakovný text. Zobrazuje sa len vtedy, ak je zapnutá možnosť šablóny showhonesty.
 
+### Abstrakty
+
 *	**`\abstrakt`**: Stručný abstrakt práce v slovenskom jazyku.
 
 *	**`\abstract`**: Stručný abstrakt práce v anglickom jazyku.
 
+*	**`\abstracttopmargin`**: dĺžka (*length*) určujúca zvislú medzeru medzi horným okrajom stránky a nadpisom **abstrakt** / **abstract**. Štandardne 3 cm.
 ### Prílohy
 
 *	**`\prilohy`**: začne sekciu s prílohami. V obsahu sa zobrazí ako samostatný nadpis "Prílohy" v súlade so smernicou.
