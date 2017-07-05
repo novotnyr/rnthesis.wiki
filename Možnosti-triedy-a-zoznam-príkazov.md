@@ -40,7 +40,7 @@ Povinné príkazy
 *	**`\inytypprace`**: Ak práca nie je tvaru "____ práca", možno zvoliť vlastný typ.
 	
 
-		\typprace{projekt k dizertačnej skúške}
+		\inytypprace{projekt k dizertačnej skúške}
 
 
 *	**`\pracovisko`**: Pracovisko / ústav / katedra, na ktorom je odovzdávaná práca.
