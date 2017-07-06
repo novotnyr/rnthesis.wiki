@@ -83,6 +83,16 @@ Voliteľné príkazy
 
 *	**`\vyhlasenie`**: Vyhlásenie o dodržiavaní podmienok pri písaní diplomovej práce. Pri neuvedení je použitý štandardný ďakovný text. Zobrazuje sa len vtedy, ak je zapnutá možnosť šablóny showhonesty.
 
+### Zadanie záverečnej práce z AiS a pod.
+
+*	**`\pdfzadanie`**: umožní vložiť do dokumentu PDF dokument so zadaním z externého systému (napr. z AIS). 
+
+		\pdfzadanie{zadanie.pdf}
+		
+	LaTeXový dokument musí v tomto prípade zaviesť balíček `pdfpages` pomocou
+	
+		\usepackage{pdfpages} 	
+
 ### Úvod, záver a špeciálne nadpisy
 
 *	**`\uvod`**: nadpis "Úvod" rovnakej veľkosti ako `\chapter`, ktorý nie je číslovaný, ale uvádza sa v obsahu. 
@@ -90,7 +100,6 @@ Voliteľné príkazy
 *	**`\chapternonumber`**: nadpis rovnaký ako `\chapter`, ktorý nie je číslovaný, ale uvádza sa v obsahu. Ukážka:
 
 		\chapternonumber{Záver}
-
 
 ### Abstrakty
 
