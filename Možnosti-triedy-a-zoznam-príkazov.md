@@ -107,6 +107,10 @@ Voliteľné príkazy
 
 *	**`\abstract`**: Stručný abstrakt práce v anglickom jazyku.
 
+*	**`\klucoveslova`**: slovenské kľúčové slová oddelené čiarkou
+
+*	**`\keywords`**: anglické kľúčové slová oddelené čiarkou
+
 *	**`\abstracttopmargin`**: dĺžka (*length*) určujúca zvislú medzeru medzi horným okrajom stránky a nadpisom **abstrakt** / **abstract**. Štandardne 3 cm.
 ### Prílohy
 
