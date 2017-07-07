@@ -1,3 +1,14 @@
+Ako sádzať prácu obojstranne?
+=============================
+
+V parametroch triedy použite nastavenia `twoside` a `openright`:
+
+	\documentclass[twoside, openright]{rnthesis}
+
+*	`twoside` zapne obojstranný režim
+*	`openright` zabezpečí, že každá kapitola sa začne vždy na novej pravej strane. Toto nastavenie ovplyvňuje aj úvody (`\uvod`), závery (`\zaver`) a prílohy (`\prilohy`).
+
+
 MikTeX bez inštalácie češtiny bliaka o neznámom DJovi (kompilujem cslatexom)
 =======================================
 
@@ -14,18 +25,18 @@ V súčasnej dobe však už neexistuje dôvod pre používanie cslatexu. Použit
 	\usepackage[utf8]{inputenc}
 	% alternativne \usepackage[cp1250]{inputenc}
 
-a kompilujte bežným @@latex@@om.
+a kompilujte bežným `latex`om.
 
 Odkazy na literatúru sú divné. Chcem citovať (1), ale LaTeX mi cituje 1, prípadne [1].
 =====================
 
-Použite balíček @@natbib@@ napr. spôsobom 
+Použite balíček `natbib` napr. spôsobom 
 
 	\usepackage[round]{natbib}. 
 
 Tým môžete dosiahnuť ľubovoľný vhodný formát odkazov na literatúru.
 
-Alternatívne môžete predefinovať príkaz \@biblabel:
+Alternatívne môžete predefinovať príkaz `\@biblabel`:
 
 	\makeatletter
 	\renewcommand*{\@biblabel}[1]{[#1]} % tu nastavte vlastny format
@@ -39,7 +50,7 @@ Odmažte voľbu `draft` z deklarácie `\documentclass`.
 Vyšiel som z príkladov a použitá literatúra sa nevysádza, či sa vysádza divne!
 =================
 
-V príklade sa mlčky predpokladá používanie BibTeXu. Správna postupnosť príkazov je potom vykompilovať súbor (najlepšie dvakrát), spustiť
+V niektorých príkladoch sa mlčky predpokladá používanie BibTeXu. Správna postupnosť príkazov je potom vykompilovať súbor (najlepšie dvakrát), spustiť
 
 	bibtex NazovLaTeXovehoSuboruBezPripony 
 
