@@ -14,11 +14,18 @@ Možnosti tried sa uvádzajú do hranatých zátvoriek za `\documentclass` a pre
 *	**`thesischapterstyle`**. Nastaví alternatívny vzhľad nadpisov pre kapitoly.
 *	**`onelinechapterstyle`**. Nastaví jednoriadkové nadpisy kapitol `\chapter`, ktoré viac pripomínajú zväčšené názvy sekcií.
 *	**`usesections`**. Optimalizuje parametre na prípad, že miesto chapterov sa používajú section ako nadpisy najvyššej úrovne. Umožňuje ľahšiu migráciu textov z triedy `article`. Pozri tiež štýl [`rnt-thm-s.sty`](https://github.com/novotnyr/rnthesis/wiki/rnt-thm.sty:-%C5%A1t%C3%BDl-pre-vety,-defin%C3%ADcie-a-d%C3%B4kazy).
-*	**`showhonesty`**. Zobraziť *Vyhlásenie* (*„Vyhlasujem, že ... som použil v súlade...“*). V nových diplomových prácach to nie je povinná časť práce.
+*	**`showhonesty`**. Zobraziť *Vyhlásenie* (*„Vyhlasujem, že ... som použil v súlade...“*). V nových záverečných prácach to nie je povinná časť práce.
 *	**`upjsfrontpage`**. Použije titulný v striktnom súlade so smernicou UPJŠ. Meno autora sa nachádza na novom riadku v ľavom dolnom rohu. Defaultne zapnuté. V opačnom prípade použije jemne odlišný štýl použitý v starších verziách šablóny, kde je meno autora v *pravom* dolnom rohu, na tom istom riadku ako rok a miesto vydania.
 *	**`disablespecwarning`**. Zakáže vysádzanie strany s upozornením, že namiesto vzoru sa má použiť schválené zadanie vytlačené z AIS podpísané vedúcim ústavu. Defaultne vypnuté, teda strana s upozornením sa vysádže.
 *	**`longabstracts`**. Zalomí stranu za slovenským abstraktom. Inými slovami, oba abstrakty budú začínať vždy na novej strane, čo sa môže hodiť v prípade, ak zaberajú viac než jednu stranu. **Prednastavená možnosť**.
 *	**`combineabstracts`**. Abstrakty sú umiestnené na rovnakú stranu. To je v spore so smernicou UPJŠ a funguje len pre krátke abstrakty.
+
+Obojstranné záverečné práce
+---------------------------
+*	**`twoside`** zapne obojstranný režim
+*	**`openright`** zabezpečí, že každá kapitola sa začne vždy na novej pravej strane. Toto nastavenie ovplyvňuje aj úvody (`\uvod`), závery (`\zaver`) a prílohy (`\prilohy`).
+
+		\documentclass[twoside, openright]{rnthesis}
 
 Preddefinované príkazy
 ======================
