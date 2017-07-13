@@ -100,6 +100,10 @@ Voliteľné príkazy
 	
 		\usepackage{pdfpages} 	
 
+	Príkaz má voliteľný parameter, ktorý sa priamo prenesie ako parametre príkazu `\includepdf`. 
+
+		\pdfzadanie[pages=1]{zadanie.pdf}
+
 ### Úvod, záver a špeciálne nadpisy
 
 *	**`\uvod`**: nadpis "Úvod" rovnakej veľkosti ako `\chapter`, ktorý nie je číslovaný, ale uvádza sa v obsahu. 
