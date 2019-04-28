@@ -42,6 +42,13 @@ Alternatívne môžete predefinovať príkaz `\@biblabel`:
 	\renewcommand*{\@biblabel}[1]{[#1]} % tu nastavte vlastny format
 	\makeatother
 
+V zozname literatúry nechcem mať čísla
+======================================
+Najjednoduchšie je zaviesť balíček `natbib` a deklarovať „prázdne“ čísla. Záporná medzera kompenzuje vzdialenosť medzi textom a okrajom stránky.
+
+    \usepackage[numbers]{natbib}
+    \renewcommand{\bibnumfmt}[1]{\hspace{-6pt}}
+
 Nevidím obrázky! Namiesto nich sú len prázdne štvorce.
 ============
 
