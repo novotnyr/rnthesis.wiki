@@ -57,9 +57,13 @@ Povinné príkazy
 		\pracovisko{Ústav informatiky}
 
 *	**`\veduci`**: Meno vedúceho práce, vrátane všetkých akademických titulov.
-	
 
 		\veduci{doc. RNDr. Jozef Mak, DrSc.}
+
+    Ak chcete zmeniť označenie vedúceho, napríklad na `Vedúca`, preddefinujte príkaz [`\tutorname`](./Preddefinovan%C3%A9-texty).
+*	**`\skolitel`**: Meno školiteľa práce, vrátane všetkých akademických titulov. Alias príkazu `\veduci`, ktorý použije v titulnom liste označenie `Školiteľ`, čo je užitočné v prípade doktorandských prác.
+	
+		\skolitel{doc. RNDr. Jozef Mak, DrSc.}
 
 *	**`\rok`**: Rok podania záverečnej práce
 	
